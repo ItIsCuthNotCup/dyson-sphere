@@ -1,0 +1,4 @@
+-r requirements.txt
+opencv-python-headless>=4.10,<4.12
+av>=14,<20
+imageio-ffmpeg>=0.5,<0.9

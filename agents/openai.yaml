@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dyson sphere"
+  short_description: "Build a cinematic Dyson sphere around a moving star"
+  default_prompt: "Use $dyson-sphere to animate a fleet closing around a star and reopening in shafts of light."
